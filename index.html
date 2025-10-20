@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Answering random questions</title>
+        <style>
+            body{background-color:rgb(239, 239, 240);padding:0;margin:0;}
+            header{background-color:rgb(236, 96, 96);color:white;width:100%;padding:6px;text-align:center;}
+            #alerti{text-align:center;}
+            #question-container{background-color:white;box-shadow:0 0 4px 3px rgba(0,0,0,.4);margin-left:60px;
+            margin-right:10px;padding:20px;height:40%;margin-top:20%;}
+            ul{list-style-type:none;}
+            ul li{text-align:center;display:flex;justify-content:center;align-items:center;}
+
+            #questions-btn{outline:none;background-color:red;color:white;font-weight:bold;padding:9px;margin-top:20px;}
+            .btn{text-align:center;}
+            p{font-weight:bold;color:blue;}
+            #alerti{padding:9px;margin-top:10px;}
+            .correct{background-color:green;color:white;font-weight:bold;}
+            .wrong{background-color:red;color:white;font-weight:bold;}
+            .none{display:none;}
+        
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Answering BenTech's Random Questions</h1>
+        </header>
+<main>
+    <div id="question-container">
+<p>🏆️Requested Questions will be displayed here with the answers Options.Choose correctly.</p>
+        
+    </div>
+    <div id="alerti"></div>
+  
+
+    <div id="ans-container"></div>
+    <div class="btn"><button id="questions-btn">Request a question</button></div>
+</main>
+<script src="random.js"></script>
+
+    </body>
+    </html>
