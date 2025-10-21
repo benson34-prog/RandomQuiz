@@ -20,6 +20,10 @@
             .correct{background-color:green;color:white;font-weight:bold;}
             .wrong{background-color:red;color:white;font-weight:bold;}
             .none{display:none;}
+            .errat{color:red;text-align:center;}
+            .right{color:blue;text-align:center;}
+            #count-right{position:fixed;top:30%;right:10px;color:blue;font-weight:bold;}
+            #count-wrong{position:fixed;top:30%;left:10px;color:red;font-weight:bold;}
         
         </style>
     </head>
@@ -37,6 +41,8 @@
 
     <div id="ans-container"></div>
     <div class="btn"><button id="questions-btn">Request a question</button></div>
+    <div id="count-right"><span id="count1">Right: 0</span></div>
+    <div id="count-wrong"><span id="count2">wrong: 0</span></div>
 </main>
 <script src="random.js"></script>
 
